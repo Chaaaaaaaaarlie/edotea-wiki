@@ -2,7 +2,7 @@
 type: meta
 title: "Quests Index"
 created: 2026-05-11
-updated: 2026-11-23
+updated: 2026-12-07
 tags:
   - meta
   - quests
@@ -12,7 +12,7 @@ status: developing
 # Quests
 
 ## Active
-- [[Weiße Echse aufspüren]] *(neu, [[Session 32]]; [[Session 33]]: Richtung Nordwesten bestätigt, Spur führt zum [[Verborgener Blütenbaum|verborgenen Blütenbaum]])*
+- [[Weiße Echse aufspüren]] *(neu, [[Session 32]]; [[Session 33]]: Richtung Nordwesten bestätigt, Spur führt zum [[Verborgener Blütenbaum|verborgenen Blütenbaum]])* *([[Session 34]]: Baum geöffnet, Abstieg in die [[Höhlen unter dem Blütenbaum]]; Naelis Ruf „Gehe tiefer in die Erde")*
 
 ## Pending
 - [[Frieden mit den Tabaxi]] *([[Session 33]]: Waffenstillstand öffentlich angekündigt)* *(neu, [[Session 32]] — Sims Friedensmission als neues Oberhaupt, nach der Echse; Rückgabe der [[Tabaxi-Puzzlebox]])*

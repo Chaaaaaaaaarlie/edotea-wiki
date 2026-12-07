@@ -9,7 +9,7 @@ tags:
   - lore
   - bestiarium
 created: 2026-06-09
-updated: 2026-11-23
+updated: 2026-12-07
 status: developing
 NoteIcon: npc
 related:
@@ -19,10 +19,13 @@ related:
   - Session 32
   - Alter Magier auf dem schwarzen Drachen
   - Session 33
+  - Session 34
+  - Riesenspinnen (Blütenbaum)
 sources:
   - Session 31 transcript
   - Session 32 transcript
   - Session 33 transcript
+  - Session 34 transcript
 
 ---
 
@@ -74,6 +77,10 @@ Eine tote, **knallrote** Kreatur, die die Gruppe in [[Session 16]] in der **verb
 
 - [[Nature's Guide]] fürchtet ihre Rückkehr, wenn Sim fort ist. Sim will den Kriegern von [[Cloud Fang]] alles erzählen, was er darüber weiß, wie man die Wesen vernichtet.
 
+## [[Session 34]] — Abgrenzung
+
+- Die Spinnen in den [[Höhlen unter dem Blütenbaum]] sind **behaarte Riesenspinnen mit Chitinpanzer** und keine roten Seelenmagie-Konstrukte. Eine Verbindung zu den Spinnenwesen wird im Spiel nicht hergestellt → eigene Seite [[Riesenspinnen (Blütenbaum)]].
+
 ## Verknüpfungen
 - [[Erliorwald]]
 - [[Borgrim Runenbrecher]]
@@ -85,3 +92,4 @@ Eine tote, **knallrote** Kreatur, die die Gruppe in [[Session 16]] in der **verb
 - [[Session 31]] · [[Session 31 transcript]]
 - [[Session 32]] · [[Session 32 transcript]]
 - [[Session 33]] · [[Session 33 transcript]]
+- [[Session 34]] · [[Session 34 transcript]]

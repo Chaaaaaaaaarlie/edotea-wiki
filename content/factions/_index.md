@@ -2,7 +2,7 @@
 type: meta
 title: "Factions Index"
 created: 2026-05-11
-updated: 2026-11-23
+updated: 2026-12-07
 tags:
   - meta
   - factions
@@ -22,6 +22,8 @@ status: developing
 
 ## Criminal & Shadow Groups
 - [[Kalineon-Royalisten]] *(neu, Session 13 — vermutete Faktion mit Wappen-Brosche, suchen Bertas Pergament)*
+
+> [!note] [[Session 34]]: keine neuen Fraktionsseiten. Die Gruppe ist unter dem [[Verborgener Blütenbaum|Blütenbaum]] und trifft nur auf [[Riesenspinnen (Blütenbaum)|Riesenspinnen]].
 
 > [!note] [[Session 33]]: keine neuen Fraktionsseiten. [[Cloud Fang]] wird bis zu Sims Rückkehr von [[Nature's Guide]] geführt.
 

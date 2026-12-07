@@ -12,14 +12,17 @@ related:
   - Tabaxi-Puzzlebox
   - Session 33
   - Verborgener Blütenbaum
+  - Session 34
+  - Chitin-Panzer (Riesenspinne)
 sources:
   - Session 28 transcript
   - Session 30 transcript
   - Session 31 transcript
   - Session 32 transcript
   - Session 33 transcript
+  - Session 34 transcript
 created: 2026-05-11
-updated: 2026-11-23
+updated: 2026-12-07
 status: developing
 ---
 ![[Hrimnir.png|533]]
@@ -220,6 +223,15 @@ status: developing
 - Erkennt die Wesen an der Furt: *„Das sind Pflanzen, keine Kreaturen."* Er habe solche schon einmal gesehen.
 - Hebt Khirin in **Riesenform (2,40 m)** in den [[Verborgener Blütenbaum|Blütenbaum]], springt nach, lässt ein Seil herunter und hängt sich dort eine Hängematte auf. Sein Kitzeln lässt Moos wachsen.
 
+## [[Session 34]]
+
+- Hat für die Runde Hinweise aus früheren Sessions zusammenfassen lassen.
+- Stürzt beim Wachstum des [[Verborgener Blütenbaum|Blütenbaums]] aus seiner Hängematte (80 Fuß) und landet mit Slow Fall unbeschadet. Springt den Schacht von Liane zu Liane hinunter, fängt sich nach einem Ausrutscher und wirkt unten **Gust of Wind** nach oben, um die anderen aufzufangen. Trägt Berta im **Bag of Holding** hinunter.
+- **Zündet die Spinnennetze an** und weckt damit die [[Riesenspinnen (Blütenbaum)|Riesenspinnen]]. Sim macht ihm Vorwürfe. Er spannt Seile am Felsvorsprung.
+- Trägt Naeli auf den Schultern und wird mit ihr von der **Unterwasserströmung** fortgerissen (3d6). Kämpft mit Stunning Strike, Flurry of Blows, Deflect Attacks, Stößen gegen die Wand und einem Luck Point. Ein Schwarm trifft ihn fast mit Maximalschaden. Am Ende hat er keine Heilzauber mehr.
+- Sammelt mehrere **Topase** ein (je 500 Gold) und plündert die große Spinne (Sleight of Hand 20): **Giftdrüse** und **[[Chitin-Panzer (Riesenspinne)|Chitin-Panzer]]**.
+- Schlägt am Ende eine Rast vor.
+
 ## Verknüpfungen
 
 - [[Berta]]
@@ -294,3 +306,4 @@ status: developing
 - [[Session 31]] · [[Session 31 transcript]]
 - [[Session 32]] · [[Session 32 transcript]]
 - [[Session 33]] · [[Session 33 transcript]]
+- [[Session 34]] · [[Session 34 transcript]]

@@ -2,7 +2,7 @@
 type: meta
 title: "Wiki Log"
 created: 2026-05-11
-updated: 2026-11-23
+updated: 2026-12-07
 tags:
   - meta
 status: evergreen
@@ -11,6 +11,32 @@ status: evergreen
 # Wiki Log
 
 Append-only. New entries at the **TOP**. Never edit past entries.
+
+## [2026-12-07] ingest | Session 34 (gespielt 2026-12-07) aus WhisperX-Transkript
+
+- **Quelle**: `craig-AKdzsqNIDD8J-Zyd41cNr-ZxZJga_20261207_210837/corrected_obsidian.md` (WhisperX `large-v3`, cuda/float16, de, Word-Timestamps, keine Diarisierung, 20 Glossar-Korrekturen). Dauer: ~3h04min, 4024 Segmente, **6** Craig-Spuren.
+- **Sprecher-Mapping**: `_blestem_`=DM („Philipp"), `drore`=[[Berta]], `feeminin`=[[Naeli]], `hansmeier`=[[Hrímnir]], `mep0510`=[[Sim]], `luke_234`=[[Khirin]].
+- **Abweichungen vom Ingest-Auftrag**: `nightcore0302 = DM` ist veraltet (keine solche Spur, DM ist `_blestem_`). `vault_review.md` schlug fälschlich „Session 35" vor, korrekt ist **Session 34**.
+- **Rohdatei kopiert**: `.raw/session-transcripts/Session 34 - 07.12.2026.md` (unveränderte Kopie, per `cmp` geprüft).
+- **Backup vor dem Ingest**: `_backups/session34_ingest_20261207_212106/wiki/` (vollständige Kopie von `wiki/`).
+- **Neue Seiten**: [[Session 34]], [[Session 34 transcript]], [[Höhlen unter dem Blütenbaum]], [[Riesenspinnen (Blütenbaum)]], [[Chitin-Panzer (Riesenspinne)]].
+- **Aktualisierte Seiten**: [[Naeli]], [[Sim]], [[Berta]], [[Khirin]], [[Hrímnir]], [[Twilight (Pony)]], [[Verborgener Blütenbaum]] (→ developing), [[Olmea-Wald]], [[Erliorwald]], [[Treant]], [[Feenwildnis]] (nur Tisch-Vergleich), [[Spinnenwesen]] (Abgrenzung), [[Weiße Echse (Vision)]], [[Drei Bücher]], [[Lady Günthers Flasche]], [[Gurde]] (leer), [[Weiße Echse aufspüren]], kurze Status-Notizen auf [[Frieden mit den Tabaxi]], [[Tabaxi-Puzzlebox]] und [[Alter Magier auf dem schwarzen Drachen]] (DM-Witz über „einen schwarzen Drachen", kein Hinweis), `wiki/index.md`, `wiki/overview.md`, alle Domain-`_index.md` (characters, locations, factions, lore, items, quests, sessions, sources), [[hot|Hot Cache]].
+- **Geprüft, nicht geändert** (Treffer der Vorab-Suche ohne Session-Bezug, meist Stichwort-Fehltreffer wie „Spinne", „Rune", „Wasser"): Aalafiel, Edgar Thorne, Elliot, Fateweaver, Fohlen, Jack, Legend Crafter, Magda, Magilanikas Maven, Magolor, Nature's Guide, Pyraschan, Sophie Marie, Spymaster, Virion Loramis, Zwergenmeister Schmiedemeisterei, Kalineon-Royalisten, Aalafiels Trank, Akronisjuwel, Bastardschwert aus Avernus, Blaue Metallbarren, Bogen +2, Cloak of Many Fashions, Demon Core, Dis-Enchanter, Drachenzahn, Gnadenpfeile, Goldene Drachenschuppe, Grünes Erz (Avernus), Krone des Hohen Rates, Lysandriels Ring, Magischer Schluessel, Ring des blutenden Magiers, Ringe des hilfreichen Magiers, Runenstein von Nature's Guide, Scale Piercers Drachenspeer, Spell-Slot-Anhänger, Staff of Charming/Fire/Warning, Wappen des alten Kalineon, Berthas Bohnen, Carbus, Druidenschrein (Cloud Fang), Eiswueste-Vulkan-Riss, Falmers, Gruft des Buches, Isolationsraum, Kalden, Schmiedemeisterei Lunovar, Styx, Apostel, Avernus, Corellon, Djinn, Goetterfunke, Goliath, Ilmater, Lathander, Marcosias, Residuum, Risse, Sariel, Torm, Tymora, Tyr, das Nichts, gesetzlose Stadt, die übrigen Bestiarium-Seiten (Dire Wolf, Dornenteufel, Drift-Zeppelin, Eulen-Harpyie, Gedankenschaender, Geist, Imp, Kettenteufel, Knochenteufel, Larvenschwarm, Ork, Rictus Mors, Riesenvögel, Shadow, Skelett, Tabaxi, Worg).
+- **Schlüssel-Erkenntnisse**:
+  - **Blütenbaum geöffnet**: Wasser, Druidcraft auf alle Astlöcher, dann Naelis **Aura of Vitality**. Der Baum wächst um 40 Fuß, der Stamm öffnet sich zu einem tiefen Schacht.
+  - **[[Höhlen unter dem Blütenbaum]]**: Spinnennetze, Felsvorsprung, Unterwasserströmung (3d6), Nest mit Skeletten und Topasen.
+  - **[[Riesenspinnen (Blütenbaum)]]**: Spinnen in Naeli-Größe, Schwärme, eine riesige Spinne (sieben Jungspinnen im Leib). Keine [[Spinnenwesen]].
+  - **Loot (Hrímnir)**: Topase je 500 Gold, Giftdrüse, Chitin-Panzer (Schmied → leichte Rüstung mit mehr AC).
+  - **Naelis Ruf**: „Gehe tiefer in die Erde."
+- **Offene Unsicherheiten dieses Ingests**:
+  - Schachttiefe: sechs Sekunden Fallzeit. Am Tisch 579 ft bzw. 176 m berechnet, der DM sagt einmal „100 Meter".
+  - Anzahl der Topase: „vier" laut DM, danach mindestens einer mehr. Vermutlich vier bis sechs.
+  - Wie Hrímnir die Netze entzündet, wird nicht gesagt.
+  - „Reflecting Enchantments" (Khirin): Herkunft unbekannt, im Vault bisher nicht dokumentiert.
+  - „Lukas, der Neugeborene" / „ihr Sohn": Ob es eine Mutterspinne gibt, ist offen. Lukas ist auch der Vorname von Khirins Spieler.
+  - Naeli und Hrímnir „auf Drakonisch": In-Character oder Witz, unklar.
+  - Fireball-HP-Rückerstattung: Grund war offenbar die in Foundry fehlende Sculpt-Spells-Aussparung. Ob der 1d8 Feuerschaden durch brennende Netze bestehen blieb, ist unklar.
+  - Khirins Exhaustion: keine neue Stufe erwähnt.
 
 ## [2026-11-23] ingest | Session 33 (gespielt 2026-11-23) aus WhisperX-Transkript
 

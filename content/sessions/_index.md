@@ -2,16 +2,17 @@
 type: meta
 title: "Sessions Index"
 created: 2026-05-11
-updated: 2026-11-23
+updated: 2026-12-07
 tags:
   - meta
   - sessions
 status: evergreen
 ---
 
-# Sessions (34)
+# Sessions (35)
 
 Neueste oben.
+- [[Session 34]]
 - [[Session 33]]
 - [[Session 32]]
 - [[Session 31]]
@@ -46,6 +47,8 @@ Neueste oben.
 - [[Session 2]]
 - [[Session 1]]
 - [[Session 0]]
+
+> [!note] [[Session 34]] wurde am 2026-12-07 aus dem WhisperX-Transkript `craig-AKdzsqNIDD8J-Zyd41cNr-ZxZJga_20261207_210837/corrected_obsidian.md` ingestiert (4024 Segmente, ~3h04min, 6 Craig-Spuren); gespielt 2026-12-07. Der [[Verborgener Blütenbaum|Blütenbaum]] öffnet sich durch Druidcraft und Naelis Aura of Vitality, Abstieg in die [[Höhlen unter dem Blütenbaum]], Kämpfe gegen [[Riesenspinnen (Blütenbaum)|Riesenspinnen]], Topase und [[Chitin-Panzer (Riesenspinne)|Chitin-Panzer]], Naelis Ruf „Gehe tiefer in die Erde".
 
 > [!note] [[Session 33]] wurde am 2026-11-23 aus dem WhisperX-Transkript `craig-uDVVTnBW4Adc-a13OnMR00u86LsG_20261123_211125/corrected_obsidian.md` ingestiert (3346 Segmente, ~2h55min, 6 Craig-Spuren); gespielt 2026-11-23. [[Nature's Guide]] vertritt Sim als Oberhaupt, Waffenstillstand mit den Tabaxi angekündigt, Berta auf das Buch der Schwellen eingestimmt, Naelis Verwandlung, Kampf gegen zwei [[Eulen-Harpyie|Eulen-Harpyien]], Entdeckung des [[Verborgener Blütenbaum|verborgenen Blütenbaums]] (Baum-Tür).
 

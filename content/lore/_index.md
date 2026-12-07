@@ -2,7 +2,7 @@
 type: meta
 title: "Lore Index"
 created: 2026-05-11
-updated: 2026-11-23
+updated: 2026-12-07
 tags:
   - meta
   - lore
@@ -23,7 +23,7 @@ status: evergreen
 ## Konzepte & Mysterien
 
 - [[Apostel]]
-- [[Drei Bücher]] *(Session 33: Berta eingestimmt, liest Theorie zu Magolors Zaubern)* *(Session 32: Bertas Seite vervollständigt das Buch der Schwellen, Schockwelle 4d10 Force; Zwerge mit schwerer Maschinerie in Khirins Kugel)* *(Session 31: fehlende Seiten im Buch der Seelen; Berta will sich auf das Buch der Schwellen attunen)*
+- [[Drei Bücher]] *(Session 34: Bertas Flugversuch mit dem Buch der Schwellen scheitert)* *(Session 33: Berta eingestimmt, liest Theorie zu Magolors Zaubern)* *(Session 32: Bertas Seite vervollständigt das Buch der Schwellen, Schockwelle 4d10 Force; Zwerge mit schwerer Maschinerie in Khirins Kugel)* *(Session 31: fehlende Seiten im Buch der Seelen; Berta will sich auf das Buch der Schwellen attunen)*
 - [[gesetzlose Stadt]] *(neu, Session 13 — Söldner-Heimat, möglicherweise [[Carbus]])*
 - [[Goetterfunke]] *(Session 31: Pyraschan reist zum Götterfunken)* *(Bezug zu [[Pyraschan]] seit Session 28 vermutet; in Session 29 vom DM erstmals bestätigt, dass er im Auftrag des Götterfunken unterwegs ist)*
 - [[Residuum]]
@@ -59,6 +59,7 @@ status: evergreen
 - [[Ork (Kreatur)]] *(Session 32: laut Sim ziehen gelegentlich Orks durch den Wald, einige wirken Magie)* *(neu, Session 28 — vierköpfige Räuberbande im [[Olmea-Wald]]; Scimitare/Speere, Dire-Wolf-Begleiter)*
 - [[Revenant]]
 - [[Eulen-Harpyie]] *(neu, Session 33 — „Owl Harpies" aus Tome of Beasts: Sleeping Song, Darkness, hölzerner Helm; Verhältnis zu den Riesenvögeln offen)*
+- [[Riesenspinnen (Blütenbaum)]] *(neu, Session 34 — Spinnen in Naeli-Größe, Schwärme und eine riesige Spinne mit sieben Jungspinnen in den [[Höhlen unter dem Blütenbaum]]; keine [[Spinnenwesen]])*
 - [[Riesenvögel (Olmea-Wald)]] *(neu, Session 29 — riesige, unnatürliche Vögel unter den fliegenden Inseln; keine echten Harpyen laut DM; steinwerfende Gruppe + bekämpfter Schwarm)*
 - [[Rictus Mors]] *(neu, Session 21 — menschenfressende Kreaturen, Angriff auf Lunovar, immun gegen Piercing)*
 - [[Shadow]]
@@ -67,7 +68,7 @@ status: evergreen
 - [[Spinnenwesen]] *(Session 32: laut Scale Piercer vom [[Alter Magier auf dem schwarzen Drachen|alten Magier auf dem schwarzen Drachen]] geschickt)* *(neu, Session 16 — totes Seelenmagie-Konstrukt im Erliorwald; Session 31: als rote Angreifer auf [[Cloud Fang]] beschrieben, unbekannter grauhaariger Magier als möglicher Kontrolleur)*
 - [[Tabaxi]] *(Session 32: Sim will Frieden → [[Frieden mit den Tabaxi]]; gestohlene [[Tabaxi-Puzzlebox]])* *(neu, Session 29 — katzenartiges Volk im [[Olmea-Wald]]; feindlicher Stamm im Krieg mit Sims Heimatdorf)*
 - [[Treant]]
-- [[Weiße Echse (Vision)]] *(Session 32: nächstes Ziel → [[Weiße Echse aufspüren]]; Sim: Nordosten?)* *(neu, Session 30 — nur in Naelis Vision gesehen; mutmaßliche Quelle/Senke des Energie-Drains im Nordwesten; Existenz/Art unbestätigt)* *(Session 33: Richtung Nordwesten bestätigt; Spur zum Blütenbaum)*
+- [[Weiße Echse (Vision)]] *(Session 32: nächstes Ziel → [[Weiße Echse aufspüren]]; Sim: Nordosten?)* *(neu, Session 30 — nur in Naelis Vision gesehen; mutmaßliche Quelle/Senke des Energie-Drains im Nordwesten; Existenz/Art unbestätigt)* *(Session 33: Richtung Nordwesten bestätigt; Spur zum Blütenbaum)* *(Session 34: Naelis Ruf „Gehe tiefer in die Erde")*
 - [[Will o Wisp]]
 - [[Worg]] *(neu, Session 16 — Feenwildnis-Bestien, Giftbiss/ätzender Speichel)*
 - [[Wraith]]

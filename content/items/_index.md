@@ -2,7 +2,7 @@
 type: meta
 title: "Items Index"
 created: 2026-05-11
-updated: 2026-11-23
+updated: 2026-12-07
 tags:
   - meta
   - items
@@ -21,7 +21,7 @@ status: developing
 - [[Aalafiels Trank]] *(neu, Session 16)* — Abscheu-Aura-Trank der Treants; 10 Min./Schluck (größenabhängig); Voraussetzung, um mit [[Aalafiel]] zu sprechen
 
 ## Artefakte
-- [[Gurde]] — Sims Erbstück, Magie-Kürbis aus Wukongs Besitz; **physisch fertig** ([[Session 14]]), bei [[Virion Loramis]] zur magischen Wiederherstellung
+- [[Gurde]] — Sims Erbstück, Magie-Kürbis aus Wukongs Besitz; **physisch fertig** ([[Session 14]]), bei [[Virion Loramis]] zur magischen Wiederherstellung *(Session 32: wieder im Einsatz; Session 34: das magische Wasser ist leer)*
 - [[Magischer Schluessel]] — Bertas Pakt-Belohnung von [[das Nichts]] ([[Session 12]]); **Funktion bestätigt** ([[Session 14]]): öffnet jede Tür zu anderem Ort
 
 ## Magische Stäbe
@@ -35,7 +35,7 @@ status: developing
 - [[Ring des blutenden Magiers]] *(neu, Session 32)* — goldener Ring: 1d12 Schaden pro Slot-Stufe statt Spell Slot; Runen „… und Sterblichkeit ist Macht"
 - [[Ringe des hilfreichen Magiers]] *(neu, Session 32)* — Ringpaar: Träger teilen Spell Slots
 - [[Spell-Slot-Anhänger]] *(neu, Session 14)* — Khirins Bestellung bei Magilanika, speichert Spell-Slot bis Stufe 3
-- [[Lady Günthers Flasche]] *(neu, Session 14)* — Pferdeflasche, Lady Günther einsperren/freilassen
+- [[Lady Günthers Flasche]] *(neu, Session 14)* — Pferdeflasche, Lady Günther einsperren/freilassen *(Session 34: Lady Günther vor dem Abstieg wieder in der Flasche)*
 - [[Krone des Hohen Rates]] *(neu, Session 14)* — von Khirin im Adelsviertel-Ratssaal vom Thron geklaut
 
 ## Werkzeuge
@@ -62,6 +62,8 @@ status: developing
 - [[Cloak of Many Fashions]] *(neu, Session 27)* — [[Hrímnir]]s persönlicher Umhang; als Fährgeld am [[Styx]] gegeben; ein ähnlicher Lumpen trieb zurück (Echtheit offen)
 
 ## Trophäen
+- [[Chitin-Panzer (Riesenspinne)]] *(neu, Session 34)* — leichtes Chitin der riesigen Spinne, ein Schmied kann daraus leichte Rüstung mit mehr AC machen; bei Hrímnir, zusammen mit einer Giftdrüse
+- Topase *(Session 34, ohne eigene Seite)* — mehrere Edelsteine aus den [[Höhlen unter dem Blütenbaum]], je 500 Gold, bei Hrímnir
 - [[Drachenzahn]] *(neu, Session 24; S32: überzeugt Scale Piercer; soll in Sims Stab eingebaut werden)* — Zahn des getöteten blauen erwachsenen Drachen, von [[Berta]] geborgen *(Session 33: von Sim zum Schmied gegeben, wird Ende eines Quarterstaffs)*
 
 > [!gap] Andere Gegenstände der Gruppe (Bertas Pergament, Khirins Kristallkugel + goldene Rose, Hrímnirs Bag of Holding, Naelis Froststab, Lucien-Münze, **Magolors Loyalitäts-Brosche** im Bag of Holding) haben noch keine eigenen Item-Seiten — bei Bedarf ergänzen.

@@ -29,14 +29,18 @@ related:
   - Session 33
   - Verborgener Blütenbaum
   - Eulen-Harpyie
+  - Session 34
+  - Höhlen unter dem Blütenbaum
+  - Riesenspinnen (Blütenbaum)
 sources:
   - Session 28 transcript
   - Session 29 transcript
   - Session 30 transcript
   - Session 32 transcript
   - Session 33 transcript
+  - Session 34 transcript
 created: 2026-09-28
-updated: 2026-11-23
+updated: 2026-12-07
 status: developing
 ---
 
@@ -110,6 +114,10 @@ Laut einem Tabaxi-Gefangenen ([[Session 29]]) liegen Teile des Olmea-Walds histo
 - An einer **Furt** leben etwa vier **Pflanzenwesen mit Mäulern**, die wie bewegliche Bäume oder Laubhaufen aussehen, keine Ents. Sie sind friedlich, solange man sie nicht berührt. Hrímnir kennt solche, Sim nicht aus diesem Waldteil.
 - Etwa einen halben Tagesmarsch von Cloud Fang entfernt liegt der **[[Verborgener Blütenbaum|verborgene Blütenbaum]]**.
 
+## [[Session 34]]
+
+- Der [[Verborgener Blütenbaum|verborgene Blütenbaum]] öffnet sich. Unter ihm liegen die **[[Höhlen unter dem Blütenbaum]]**, ein Höhlensystem mit Spinnennetzen, einem unterirdischen Wasserlauf mit starker Strömung und einem Nest der [[Riesenspinnen (Blütenbaum)|Riesenspinnen]].
+
 ## Verknüpfungen
 - [[Session 28]] · [[Session 28 transcript]] · [[Session 29]] · [[Session 29 transcript]] · [[Session 30]] · [[Session 30 transcript]] · [[Session 27]] · [[Styx]] · [[Avernus]]
 - [[Berta]] · [[Hrímnir]] · [[Naeli]] · [[Sim]] · [[Pyraschan]] · [[Magda]] · [[Khirin]]
@@ -117,3 +125,4 @@ Laut einem Tabaxi-Gefangenen ([[Session 29]]) liegen Teile des Olmea-Walds histo
 - [[Cloud Fang]] · [[Scale Piercer]] · [[Storm Holder]] · [[Druidenschrein (Cloud Fang)]] · [[Nature's Guide]] · [[Weiße Echse (Vision)]]
 - [[Session 32]] · [[Session 32 transcript]]
 - [[Session 33]] · [[Session 33 transcript]]
+- [[Session 34]] · [[Session 34 transcript]]

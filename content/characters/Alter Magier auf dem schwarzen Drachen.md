@@ -26,12 +26,14 @@ related:
   - Session 31
   - Session 32
   - Session 33
+  - Session 34
 sources:
   - Session 31 transcript
   - Session 32 transcript
   - Session 33 transcript
+  - Session 34 transcript
 created: 2026-11-16
-updated: 2026-11-23
+updated: 2026-12-07
 ---
 
 # Alter Magier auf dem schwarzen Drachen
@@ -66,8 +68,13 @@ Lange, glatt gekämmte **graue Haare**, **geflochtener Bart**, alt, aber sehr st
 
 - Keine neuen Informationen. [[Nature's Guide]] fürchtet die Rückkehr der [[Spinnenwesen]], wenn Sim Cloud Fang verlässt. Sim will den Kriegern erklären, wie man sie vernichtet.
 
+## [[Session 34]]
+
+- Nicht aufgetreten. Der DM witzelt im Spinnenkampf, gleich komme „ein schwarzer Drache". Das ist ein Scherz und kein Hinweis.
+
 ## Verknüpfungen
 - [[Scale Piercer]] · [[Berta]] · [[Spinnenwesen]] · [[Magolor]] · [[Drachenzahn]]
 - [[Cloud Fang]] · [[Olmea-Wald]] · [[Lunovar]]
 - [[Session 21]] · [[Session 24]] · [[Session 31]] · [[Session 32]] · [[Session 32 transcript]]
 - [[Session 33]] · [[Session 33 transcript]]
+- [[Session 34]] · [[Session 34 transcript]]

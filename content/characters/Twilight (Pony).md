@@ -18,13 +18,15 @@ related:
   - Sim
   - Magische Akademie Lunovar
   - Session 33
+  - Session 34
 sources:
   - Session 13 transcript
   - Session 14
   - Session 14 transcript
   - Session 33 transcript
+  - Session 34 transcript
 created: 2026-05-18
-updated: 2026-11-23
+updated: 2026-12-07
 status: developing
 ---
 
@@ -83,9 +85,15 @@ Der Schüler verlangt sein "Reagenz" zurück, droht mit seiner Familie. **[[Nael
 - Naeli reitet auf Lady Günther aus Cloud Fang. Im Harpyienkampf versteckt sie sich zwischen den Bäumen und **schläft durch den Sleeping Song ein** (als Einzige). Vor dem Klettern auf den Blütenbaum steckt Naeli sie wieder in die Flasche.
 - In Foundry ist Naeli jetzt Owner von Lady Günther, angelegt als „Vehikel" zum Reiten.
 
+## [[Session 34]]
+
+- Lady Günther ist am Anfang am [[Verborgener Blütenbaum|Blütenbaum]] und kommt zu Naeli, als die Erde bebt. Vor dem Abstieg steckt Naeli sie in die [[Lady Günthers Flasche|Flasche]].
+- Der DM sieht auf dem Token **Flügel** und fragt, ob Lady Günther nicht gleiten könne. Naeli: Das sei nie festgelegt worden. Ob sie fliegen oder gleiten kann, bleibt offen (siehe Offene Fragen).
+
 ## Verknüpfungen
 - [[Naeli]] · [[Sim]] · [[Fohlen]] · [[Virion Loramis]]
 - [[Lady Günthers Flasche]]
 - [[Magische Akademie Lunovar]]
 - [[Session 13]] · [[Session 14]]
 - [[Session 33]] · [[Session 33 transcript]]
+- [[Session 34]] · [[Session 34 transcript]]

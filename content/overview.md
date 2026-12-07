@@ -2,7 +2,7 @@
 type: overview
 title: "Edotea — Willkommen"
 created: 2026-05-11
-updated: 2026-11-23
+updated: 2026-12-07
 tags:
   - overview
   - campaign
@@ -15,7 +15,7 @@ sources: []
 
 ## Einstieg
 
-- [[Session 33|Aktuelle Session: Session 33]]
+- [[Session 34|Aktuelle Session: Session 34]]
 - [[Kontinent Edotea]]
 - [[Kalineon]]
 - [[Lunovar]]
@@ -63,7 +63,8 @@ sources: []
 
 ## Aktuelle Fäden
 
-- **Der verborgene Blütenbaum ([[Session 33]])**: Naelis innerer Drang führt nach Nordwesten zu einem magischen Riesenbaum. Er ist eine Tür, die sich öffnet, wenn er vollständig erblüht → [[Verborgener Blütenbaum]], [[Weiße Echse aufspüren]].
+- **Unter dem Blütenbaum ([[Session 34]])**: Druidcraft und Naelis Aura of Vitality öffnen den [[Verborgener Blütenbaum|Blütenbaum]]. Ein tiefer Schacht führt in die [[Höhlen unter dem Blütenbaum]] mit einem Nest von [[Riesenspinnen (Blütenbaum)|Riesenspinnen]]. Eine riesige Spinne ist tot. Naeli spürt: **„Gehe tiefer in die Erde"** → [[Weiße Echse aufspüren]].
+- **Der verborgene Blütenbaum ([[Session 33]], geöffnet in [[Session 34]])**: Naelis innerer Drang führt nach Nordwesten zu einem magischen Riesenbaum. Er ist eine Tür, die sich öffnet, wenn er vollständig erblüht → [[Verborgener Blütenbaum]], [[Weiße Echse aufspüren]].
 - **Naelis Verwandlung ([[Session 33]])**: etwa 26 cm gewachsen, blasser, schuppige Hautstellen. Begann im Wald, Ursache unbekannt.
 - **Sims Abschied ([[Session 33]])**: [[Nature's Guide]] vertritt ihn als Oberhaupt, Waffenstillstand mit den Tabaxi öffentlich angekündigt, neuer Drachenzahn-Stab beim Schmied.
 - **Sim ist Oberhaupt von [[Cloud Fang]] ([[Session 32]])**: Duell gewonnen, Scale Piercer begnadigt. Abgeschlossen → [[Scale Piercer herausfordern]].
@@ -96,6 +97,7 @@ sources: []
 
 ## Letzte Sessions
 
+- [[Session 34]]
 - [[Session 33]]
 - [[Session 32]]
 - [[Session 31]]

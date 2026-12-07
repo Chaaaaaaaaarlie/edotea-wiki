@@ -2,7 +2,7 @@
 type: quest
 title: "Frieden mit den Tabaxi"
 created: 2026-11-16
-updated: 2026-11-23
+updated: 2026-12-07
 tags:
   - quest
 quest_status: pending
@@ -20,9 +20,11 @@ related:
   - Olmea-Wald
   - Session 32
   - Session 33
+  - Session 34
 sources:
   - Session 32 transcript
   - Session 33 transcript
+  - Session 34 transcript
 ---
 
 # Frieden mit den Tabaxi
@@ -48,7 +50,12 @@ Scale Piercer bezweifelt, dass die Tabaxi sich je verbünden würden, „vor all
 ## Resolution
 *(offen)*
 
+## [[Session 34]]
+
+- Kein Fortschritt: Die Gruppe ist unter dem [[Verborgener Blütenbaum|Blütenbaum]] auf der Spur der weißen Echse ([[Weiße Echse aufspüren]]). Die Tabaxi bleiben das nächste Ziel danach.
+
 ## Verknüpfungen
 - [[Tabaxi]] · [[Sim]] · [[Cloud Fang]] · [[Scale Piercer]] · [[Tabaxi-Puzzlebox]] · [[Olmea-Wald]]
 - [[Session 32]]
 - [[Session 33]] · [[Session 33 transcript]]
+- [[Session 34]] · [[Session 34 transcript]]

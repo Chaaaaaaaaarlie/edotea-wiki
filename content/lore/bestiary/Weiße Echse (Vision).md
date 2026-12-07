@@ -18,13 +18,16 @@ related:
   - Weiße Echse aufspüren
   - Session 33
   - Verborgener Blütenbaum
+  - Session 34
+  - Höhlen unter dem Blütenbaum
 sources:
   - Session 30 transcript
   - Session 31 transcript
   - Session 32 transcript
   - Session 33 transcript
+  - Session 34 transcript
 created: 2026-10-19
-updated: 2026-11-23
+updated: 2026-12-07
 ---
 
 # Weiße Echse (Vision)
@@ -61,6 +64,10 @@ Nichts bekannt — die Kreatur/das Phänomen ist im Transkript nicht weiter erkl
 - Sim vermutet einen Zusammenhang zwischen der Echse und **Naelis Verwandlung** (Wachstum, Blässe, schuppige Hautstellen). Naeli: „Das kann ich mir nicht vorstellen."
 - Naelis innerer Drang führt zum **[[Verborgener Blütenbaum|verborgenen Blütenbaum]]**, einer magischen Tür. Ob die Echse dahinter liegt, ist offen.
 
+## [[Session 34]]
+
+- Der [[Verborgener Blütenbaum|Blütenbaum]] öffnet sich und führt in die [[Höhlen unter dem Blütenbaum]]. Dort fragt Naeli in sich hinein, ob sie etwas von der Echse spürt (Nature/Arcana 28). Die Natur antwortet mit einem Ruf: **„Gehe tiefer in die Erde."** Die Echse selbst wurde noch nicht gesehen.
+
 ## Connections
 - [[Naeli]]
 - [[Nature's Guide]]
@@ -70,3 +77,4 @@ Nichts bekannt — die Kreatur/das Phänomen ist im Transkript nicht weiter erkl
 - [[Session 31]] · [[Session 31 transcript]]
 - [[Session 32]] · [[Session 32 transcript]]
 - [[Session 33]] · [[Session 33 transcript]]
+- [[Session 34]] · [[Session 34 transcript]]

@@ -2,20 +2,21 @@
 type: meta
 title: "Sources Index"
 created: 2026-05-11
-updated: 2026-11-23
+updated: 2026-12-07
 tags:
   - meta
   - sources
 status: developing
 ---
 
-# Sources (22)
+# Sources (23)
 
 > [!note] Diese Seite wurde zuletzt nicht bei jedem Ingest vollständig gepflegt (Session 19/20 transcripts fehlten). Vollständige Liste siehe [[index|Wiki Index]].
 
 Eine Übersichtsseite pro Roh-Quelle aus `.raw/` (oder ggf. `_transcribex_backups/`).
 
 ## Session Transcripts
+- [[Session 34 transcript]] — WhisperX-Transkript (`large-v3`), Session 34, ingestiert 2026-12-07, `.raw/session-transcripts/Session 34 - 07.12.2026.md` (4024 Segmente, ~3h04min, 6 Craig-Spuren, 20 Glossar-Korrekturen). Ingest-Auftrag nannte veraltet `nightcore0302 = DM`, DM ist `_blestem_`. `vault_review.md` schlug fälschlich „Session 35" vor.
 - [[Session 33 transcript]] — WhisperX-Transkript (`large-v3`), Session 33, ingestiert 2026-11-23, `.raw/session-transcripts/Session 33 - 23.11.2026.md` (3346 Segmente, ~2h55min, 6 Craig-Spuren, 87 Glossar-Korrekturen). Ingest-Auftrag nannte veraltet `nightcore0302 = DM`, DM ist `_blestem_`. `vault_review.md` schlug fälschlich „Session 34" vor.
 - [[Session 32 transcript]] — WhisperX-Transkript (`large-v3`), Session 32, ingestiert 2026-11-16, `.raw/session-transcripts/Session 32 - 16.11.2026.md` (3455 Segmente, ~3h04min, 6 Craig-Spuren, 47 Glossar-Korrekturen). Ingest-Auftrag nannte veraltet `nightcore0302 = DM`, DM ist `_blestem_`. `vault_review.md` schlug fälschlich „Session 33" vor.
 - [[Session 31 transcript]] — WhisperX-Transkript (`large-v3`), Session 31, ingestiert 2026-11-09, `.raw/session-transcripts/Session 31 - 09.11.2026.md` (4759 Segmente, ~3h56min, 6 Craig-Spuren, 97 Glossar-Korrekturen)

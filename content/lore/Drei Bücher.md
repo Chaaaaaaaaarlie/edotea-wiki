@@ -13,6 +13,7 @@ related:
   - Session 31
   - Session 32
   - Session 33
+  - Session 34
 sources:
   - Tagebücher Wilhelm Casterwill
   - Session 17 transcript
@@ -20,8 +21,9 @@ sources:
   - Session 31 transcript
   - Session 32 transcript
   - Session 33 transcript
+  - Session 34 transcript
 created: 2026-05-11
-updated: 2026-11-23
+updated: 2026-12-07
 status: developing
 ---
 # Die drei Bücher
@@ -123,6 +125,10 @@ Per [[Berta]]s Detect Thoughts auf [[Sophie Marie]]: die zwei Folianten, die [[M
 - Ihr Versuch, daraus einen Weg zum Schließen eines [[Risse|Risses]] zu konstruieren, scheitert (Arcana 13).
 - **Aktueller Träger: Berta**, eingestimmt.
 
+## [[Session 34]] — Fliegen mit dem Buch der Schwellen?
+
+- [[Berta]] liegt in Hrímnirs Bag of Holding und lässt den Sack auf das schwebende **Buch der Schwellen** legen, um darauf zu fliegen. Laut DM sollte das nicht klappen, weil das Buch **„satellitenartig" um sie kreist**. Bei Arcana 14 ist das Buch „überfordert": Berta glitcht hektisch auf und ab und schlägt mit dem Kopf auf (1d8 Bludgeoning). Der DM nennt die Idee „eine verdammt gute".
+
 ## Verknüpfungen
 
 - [[Borgrim Runenbrecher]]
@@ -154,3 +160,4 @@ Per [[Berta]]s Detect Thoughts auf [[Sophie Marie]]: die zwei Folianten, die [[M
 - [[Session 31]] · [[Session 31 transcript]]
 - [[Session 32]] · [[Session 32 transcript]]
 - [[Session 33]] · [[Session 33 transcript]]
+- [[Session 34]] · [[Session 34 transcript]]

@@ -9,8 +9,12 @@ tags:
   - lore
   - ebene
 created: 2026-06-09
-updated: 2026-06-09
+updated: 2026-12-07
 status: seed
+related:
+  - Session 34
+sources:
+  - Session 34 transcript
 ---
 
 # Feenwildnis
@@ -24,8 +28,13 @@ Eine andere Ebene (Feywild), die in [[Session 16]] erstmals konkret auftaucht. H
 - Die [[Worg|Worge]], die die Gruppe angriffen, stammen aus der Feenwildnis ([[Sim]] + [[Khirin]] bestätigten: *nicht von dieser Welt*).
 - Auf der anderen Seite liegt die **Heimat** der Treants. Sie brachten die Gruppe (noch) nicht hindurch, würden sie aber **im Notfall** dorthin geleiten.
 
+## [[Session 34]]
+
+- Nur als Vergleich am Tisch erwähnt: Das Portal im [[Erliorwald]] diente als Denkanstoß für den [[Verborgener Blütenbaum|Blütenbaum]]. Dass der Baum in die Feenwildnis führt, ist **nicht** belegt: Er führt in ein unterirdisches Höhlensystem → [[Höhlen unter dem Blütenbaum]].
+
 ## Verknüpfungen
 - [[Erliorwald]]
 - [[Treant]]
 - [[Worg]]
 - [[Session 16]]
+- [[Session 34]] · [[Session 34 transcript]]

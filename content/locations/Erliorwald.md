@@ -15,12 +15,14 @@ related:
   - Worg
   - Gruft des Buches
   - Aalafiel
+  - Session 34
 sources:
   - Session 15 transcript
   - Session 16 transcript
   - Session 17 transcript
+  - Session 34 transcript
 created: 2026-05-11
-updated: 2026-06-16
+updated: 2026-12-07
 status: developing
 ---
 # Erliorwald
@@ -68,6 +70,10 @@ Geheimnisvoller Wald in der Nähe von [[Lunovar]], etwa 3 Stunden Fußmarsch ent
 - Können die glühwürmchenartigen Lichter kommunizieren oder führen?
 - Welche Rolle spielen die Stolperdrähte — Schutz oder Alarm?
 
+## [[Session 34]]
+
+- Nur am Tisch erwähnt: Hrímnirs Spieler erinnert an die Pixies und das vom [[Treant]] bewachte Feenwildnis-Portal, als Vergleich für den [[Verborgener Blütenbaum|Blütenbaum]] im [[Olmea-Wald]]. Keine neuen Informationen zum Erliorwald.
+
 ## Verknüpfungen
 
 - [[Kontinent Edotea]]
@@ -85,3 +91,4 @@ Geheimnisvoller Wald in der Nähe von [[Lunovar]], etwa 3 Stunden Fußmarsch ent
 - [[Session 15]]
 - [[Session 16]]
 - [[Session 17]]
+- [[Session 34]] · [[Session 34 transcript]]

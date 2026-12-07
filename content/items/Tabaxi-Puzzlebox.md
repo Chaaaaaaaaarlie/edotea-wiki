@@ -22,11 +22,13 @@ related:
   - Frieden mit den Tabaxi
   - Session 32
   - Session 33
+  - Session 34
 sources:
   - Session 32 transcript
   - Session 33 transcript
+  - Session 34 transcript
 created: 2026-11-16
-updated: 2026-11-23
+updated: 2026-12-07
 ---
 
 # Tabaxi-Puzzlebox
@@ -51,8 +53,13 @@ Bei der Gruppe, Träger nicht explizit genannt (vermutlich Naeli). **Plan:** als
 
 - Nicht im Spiel benutzt. Sim kündigt in [[Cloud Fang]] einen Waffenstillstand mit den [[Tabaxi]] an. Die Rückgabe der Kiste bleibt Teil des Plans → [[Frieden mit den Tabaxi]]. Die Gruppe zieht aber zuerst zur weißen Echse.
 
+## [[Session 34]]
+
+- Nicht erwähnt. Die Rückgabe an die Tabaxi steht weiter aus → [[Frieden mit den Tabaxi]].
+
 ## Verknüpfungen
 - [[Tabaxi]] · [[Scale Piercer]] · [[Naeli]] · [[Hrímnir]] · [[Khirin]] · [[Cloud Fang]]
 - [[Ring des blutenden Magiers]] · [[Ringe des hilfreichen Magiers]] · [[Frieden mit den Tabaxi]]
 - [[Session 32]] · [[Session 32 transcript]]
 - [[Session 33]] · [[Session 33 transcript]]
+- [[Session 34]] · [[Session 34 transcript]]

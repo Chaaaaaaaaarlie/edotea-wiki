@@ -3,7 +3,7 @@ type: lore
 title: "Treant"
 lore_category: bestiary
 created: 2026-05-11
-updated: 2026-11-23
+updated: 2026-12-07
 status: mature
 tags:
   - lore
@@ -28,8 +28,10 @@ HG: 9
 NoteIcon: npc
 related:
   - Session 33
+  - Session 34
 sources:
   - Session 33 transcript
+  - Session 34 transcript
 ---
 
 # Informationen
@@ -89,6 +91,10 @@ Der Treant war freundlich und so gingen wir einfach an ihm vorbei, nachdem der T
 
 - An einer Furt im [[Olmea-Wald]] trifft die Gruppe auf Pflanzenwesen mit Mäulern, die laut DM **keine Ents** sind. Am Tisch fallen Vergleiche mit „Trends" (Treants), mit denen die Gruppe „letztens" gesprochen habe. Hrímnir: „Ein Trend ist eine Pflanze."
 
+## [[Session 34]]
+
+- Nur als Vergleich am Tisch erwähnt (Treant als Wächter des Feenwildnis-Portals im [[Erliorwald]]), beim Rätsel um den [[Verborgener Blütenbaum|Blütenbaum]]. Keine neuen Informationen.
+
 ## Verknüpfungen
 
 - [[Berta]]
@@ -107,3 +113,4 @@ Der Treant war freundlich und so gingen wir einfach an ihm vorbei, nachdem der T
 - [[Session 16]]
 - [[Sim]]
 - [[Session 33]] · [[Session 33 transcript]]
+- [[Session 34]] · [[Session 34 transcript]]

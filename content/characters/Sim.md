@@ -18,14 +18,16 @@ related:
   - Session 33
   - Runenstein von Nature's Guide
   - Verborgener Blütenbaum
+  - Session 34
 sources:
   - Session 28 transcript
   - Session 30 transcript
   - Session 31 transcript
   - Session 32 transcript
   - Session 33 transcript
+  - Session 34 transcript
 created: 2026-05-11
-updated: 2026-11-23
+updated: 2026-12-07
 status: developing
 ---
 # Sim
@@ -229,6 +231,14 @@ status: developing
 - Gibt eine überzählige Inspiration an Khirin weiter. Misst Naelis Wachstum mit dem „Naeli-Seil".
 - Unterwegs: Er erkennt Krallenspuren großer Vögel (Nature 21), entdeckt die angreifenden [[Eulen-Harpyie|Eulen-Harpyien]] und rettet sich mit Heroic Inspiration vor dem Sleeping Song. An der Furt schleicht er durchs Wasser. Am [[Verborgener Blütenbaum|Blütenbaum]] klopft er den hohlen Stamm ab, gräbt mit der Axt und trinkt „auf [[Wukong]]".
 
+## [[Session 34]] — Unter dem Blütenbaum
+
+- Seine **[[Gurde]] ist leer**. Er gießt normales Wasser in ein Astloch des [[Verborgener Blütenbaum|Blütenbaums]], und aus der Wurzel sprießt ein Trieb. Er hat **Speak with Animals** vorbereitet.
+- Befreit Berta aus den Ästen und hält sie dabei „heroisch" an der Kehle. Fängt **Naeli** am Felsvorsprung auf (Dex 15) und zieht sie hoch.
+- Kann die Spinnenart nicht bestimmen (Nature 22), erkennt aber die dicken Einzelfäden großer Spinnen. Wirft Hrímnir vor, alles anzuzünden: *„Du bringst uns noch um."*
+- Hält zunächst das Folgen durch die Strömung für zu gefährlich, schlägt ein Seil vor und bringt dann **Khirin im Arm** an der Decke entlang hindurch. Berta hält telepathisch Kontakt mit ihm.
+- Kämpft mit dem Bogen und Battle-Master-Manövern (Maneuvering Attack, Precision Attack, Tactical Shift) und einem Mal auf das Ziel (vermutlich Hunter's Mark). Er **tötet die riesige Spinne** im Nest („Killstealer") → [[Riesenspinnen (Blütenbaum)]].
+
 ## Verknüpfungen
 
 - [[Cadnix]]
@@ -301,3 +311,4 @@ status: developing
 - [[Session 31]] · [[Session 31 transcript]]
 - [[Session 32]] · [[Session 32 transcript]]
 - [[Session 33]] · [[Session 33 transcript]]
+- [[Session 34]] · [[Session 34 transcript]]

@@ -2,7 +2,7 @@
 type: meta
 title: "Locations Index"
 created: 2026-05-11
-updated: 2026-11-23
+updated: 2026-12-07
 tags:
   - meta
   - locations
@@ -68,8 +68,9 @@ status: evergreen
 
 ## Unbekannte Region / Andere Ebene
 
-- [[Olmea-Wald]] *(neu, Session 28 als Arbeitstitel „Kristallhöhlenwald", benannt Session 29 — evtl. nicht mehr [[Avernus]], unbestätigt)* — ausgedehnter Wald mit See/Wasserfall/Kristallhöhle (S28) und zerbröckelnden fliegenden Inseln im Osten (S29); Tabaxi-Stamm, steinwerfende Riesenvögel; Krater mit Ork-Arm (S30); gesünder Richtung Nordwesten, Furt mit Pflanzenwesen (S33)
-- [[Verborgener Blütenbaum]] *(neu, Session 33)* — magischer Riesenbaum im Olmea-Wald, Krone als verborgener Pavillon; laut Identify eine Tür, die sich durch vollständiges Erblühen öffnet
+- [[Olmea-Wald]] *(neu, Session 28 als Arbeitstitel „Kristallhöhlenwald", benannt Session 29 — evtl. nicht mehr [[Avernus]], unbestätigt)* — ausgedehnter Wald mit See/Wasserfall/Kristallhöhle (S28) und zerbröckelnden fliegenden Inseln im Osten (S29); Tabaxi-Stamm, steinwerfende Riesenvögel; Krater mit Ork-Arm (S30); gesünder Richtung Nordwesten, Furt mit Pflanzenwesen (S33); Höhlen unter dem Blütenbaum (S34)
+- [[Verborgener Blütenbaum]] *(neu, Session 33)* — magischer Riesenbaum im Olmea-Wald, Krone als verborgener Pavillon; laut Identify eine Tür, die sich durch vollständiges Erblühen öffnet *(Session 34: durch Druidcraft und Aura of Vitality geöffnet, Schacht in die Tiefe)*
+- [[Höhlen unter dem Blütenbaum]] *(neu, Session 34)* — Höhlensystem unter dem Blütenbaum: Spinnennetze, Felsvorsprung, Unterwasserströmung, Spinnennest mit Skeletten und Topasen; es geht tiefer
 - [[Carbus]] — = [[gesetzlose Stadt|gesetzlose Stadt]] (bestätigt in [[Session 14]]); Heimat von [[Jack]], [[Edgar Thorne]], und den Spymaster-Söldnern
 - [[Berthas Bohnen]] *(Session 31: Tür nach Lunovar zerstört)* *(neu, Session 14)* — Kaffeebar an unbekannter Ebene, erreichbar via [[Magischer Schluessel|Schlüssel des Nichts]]
 - [[Verhängnisturm]] *(neu, Session 17)* — mythischer Turm, in jedem Realm am selben Ort; hier mitten im Meer; Heimat von [[Aalafiel]]s Fluch-Wesen

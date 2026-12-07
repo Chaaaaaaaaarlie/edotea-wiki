@@ -13,10 +13,12 @@ related:
   - Magilanikas Maven
   - Virion Loramis
   - Session 32
+  - Session 34
 sources:
   - Session 32 transcript
+  - Session 34 transcript
 created: 2026-05-12
-updated: 2026-11-16
+updated: 2026-12-07
 status: developing
 ---
 
@@ -67,8 +69,13 @@ Alternative Magie-Anlaufstelle wäre [[Magilanikas Maven]] gewesen (sie bot in S
 - [[Sim]] benutzt seine Gurde im Duell gegen [[Scale Piercer]] (am Tisch als Bonusaktion, die genaue Wirkung nennt das Transkript nicht). Sie scheint also wieder einsatzfähig zu sein. Wann sie von [[Virion Loramis]] zurückkam, ist im Vault nicht dokumentiert.
 - Sim findet in seiner Vorratskammer ein Lehmfass mit etwa 5 l Sake, das der Form der Gurde ähnelt. Berta nennt die Gurde ein Artefakt „unbekannter Herkunft", das nicht zum Fähigkeitsniveau der Simianer passe.
 
+## [[Session 34]]
+
+- Naeli fragt nach dem „magischen Wasser aus der Gurde". Sim: *„Nein, die ist leider leer."* Er hat nur normales Wasser dabei. Die Gurde enthält also magisches Wasser, ist derzeit aber leer. Ob und wie sie sich wieder füllt, ist nicht bekannt.
+
 ## Verknüpfungen
 - [[Sim]] · [[Wukong]] · [[Magilanikas Maven]] · [[Virion Loramis]] · [[Fohlen]]
 - [[Schmiedemeisterei Lunovar]] · [[Zwergenmeister Schmiedemeisterei]]
 - [[Session 6]] · [[Session 7]] · [[Session 8]] · [[Session 12]] · [[Session 13]] · [[Session 14]]
 - [[Session 32]] · [[Session 32 transcript]]
+- [[Session 34]] · [[Session 34 transcript]]

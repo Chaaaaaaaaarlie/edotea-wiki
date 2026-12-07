@@ -13,6 +13,8 @@ related:
   - Weiße Echse aufspüren
   - Session 33
   - Verborgener Blütenbaum
+  - Session 34
+  - Höhlen unter dem Blütenbaum
 sources:
   - Tagebücher Wilhelm Casterwill
   - Session 17 transcript
@@ -21,8 +23,9 @@ sources:
   - Session 31 transcript
   - Session 32 transcript
   - Session 33 transcript
+  - Session 34 transcript
 created: 2026-05-11
-updated: 2026-11-23
+updated: 2026-12-07
 status: developing
 ---
 ![[Naeli.png|496]]
@@ -218,6 +221,15 @@ status: developing
 - Führt die Gruppe nach **Nordwesten**, später fühlt sie sich nach Norden gezogen. Ihre innere Stimme („als würde der Wald selbst dich rufen") führt sie zum **[[Verborgener Blütenbaum|verborgenen Blütenbaum]]**, der nach ihr ruft. Sie kriecht unter die Wurzeln, malt druidische Zeichen und gießt **Drachenzorn** an die Wurzeln („auf die Götter und auf euch"). Sie hat **Druidcraft nicht vorbereitet**. Plant Growth ist der nächste Versuch.
 - Sagt, sie könne in ihrer Trance über Nacht lernen, mit Pflanzen zu sprechen.
 
+## [[Session 34]]
+
+- Fragt sich, ob der Baum Heilung oder vitale Energie braucht. Ihre **Aura of Vitality**, auf den [[Verborgener Blütenbaum|Blütenbaum]] fokussiert, öffnet ihn: Die Erde bebt, der Baum wächst um 40 Fuß, der Stamm öffnet sich. Druidcraft hatte sie weiter nicht vorbereitet („Ich bin so ein nutzloser Druide").
+- Steckt Lady Günther ([[Twilight (Pony)]]) vor dem Abstieg in die [[Lady Günthers Flasche|Flasche]]. Springt im Vertrauen auf Hrímnirs Gust of Wind in den Schacht, Berta fängt sie mit Telekinesis ab.
+- Rutscht am Felsvorsprung ab, Sim fängt sie am Arm (1d4). Reitet danach meist auf **Hrímnirs Schultern**. Mit ihm wird sie von der Unterwasserströmung fortgerissen (3d6). Laut Naeli haben die beiden sich dabei **„auf Drakonisch unterhalten"**. Ob das ernst gemeint ist, bleibt offen.
+- Kämpft mit **Poison Spray** („Vielleicht sollte ich von Eis auf Gift umspringen"), **Moonbeam** und vermutlich weiteren Zaubern. Ein Fireball von Khirin trifft sie mit 33 Schaden, der DM erstattet die HP zurück. Ihre Heilung für Hrímnirs Bein misslingt mit drei Einsen. Sie kann laut eigener Aussage nur einen Gefährten per Revivify wiederbeleben. Am Tisch gilt sie mit etwa 75 HP als die Figur mit den meisten Trefferpunkten.
+- Witz am Tisch: Sie sei „um drei Zentimeter gewachsen".
+- **Ruf in die Tiefe**: Mit Nature/Arcana 28 spürt sie in den [[Höhlen unter dem Blütenbaum]], wie die Natur sie ruft: **„Gehe tiefer in die Erde."** → [[Weiße Echse aufspüren]].
+
 ## Verknüpfungen
 
 - [[Anwesen]]
@@ -289,3 +301,4 @@ status: developing
 - [[Session 31]] · [[Session 31 transcript]]
 - [[Session 32]] · [[Session 32 transcript]]
 - [[Session 33]] · [[Session 33 transcript]]
+- [[Session 34]] · [[Session 34 transcript]]

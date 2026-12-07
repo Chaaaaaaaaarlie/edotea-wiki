@@ -13,14 +13,16 @@ related:
   - Alter Magier auf dem schwarzen Drachen
   - Session 33
   - Verborgener Blütenbaum
+  - Session 34
 sources:
   - Session 28 transcript
   - Session 30 transcript
   - Session 31 transcript
   - Session 32 transcript
   - Session 33 transcript
+  - Session 34 transcript
 created: 2026-05-11
-updated: 2026-11-23
+updated: 2026-12-07
 status: developing
 ---
 # Berta
@@ -250,6 +252,14 @@ status: developing
 - Im Harpyienkampf schwer getroffen („Pass auf den Hut auf, der ist brandneu!"). Ihr Zauber zerschmettert die zweite Harpyie (vermutlich Shatter).
 - An der Furt: Telepathie ohne Antwort, Ablenkung mit Thaumaturgy. Am [[Verborgener Blütenbaum|Blütenbaum]] hilft sie Khirin mit Telekinesis und wirkt **Identify als Ritual**: Der Baum ist eine Tür, die sich durch vollständiges Erblühen öffnet. Ihr Druidcraft bewirkt nichts.
 
+## [[Session 34]]
+
+- Findet per Investigation (24) die vielen **Astlöcher** des [[Verborgener Blütenbaum|Blütenbaums]] und lässt mit **Druidcraft** aus jedem einen Zweig wachsen. Einer trifft sie im Gesicht. Beim Wachstum des Baums bleibt ihre Robe in den Ästen hängen, Sim befreit sie (und hält sie an der Kehle, sie muss ja nicht atmen).
+- Bremst Khirin und Naeli mit **Telekinesis** und holt die Seile am Felsvorsprung wieder ein.
+- **Experiment mit dem Buch der Schwellen**: In Hrímnirs Bag of Holding liegend lässt sie sich auf das schwebende Buch legen, um zu fliegen. Bei Arcana 14 glitcht sie auf und ab und schlägt mit dem Kopf auf (1d8). Laut DM eine „verdammt gute" Idee, die eigentlich nicht klappen kann, weil das Buch „satellitenartig" um sie kreist → [[Drei Bücher]].
+- Baut eine **telepathische Verbindung zu Sim** auf (fünf Minuten) und **läuft unter Wasser** gegen die Strömung, weil sie nicht atmen muss.
+- Kämpft mit **Shatter** und **Eldritch Blast** (der DM witzelt über ihren Patron). Sie wird mit Netzen überzogen und von Sim und Khirin freigeschnitten. Am Ende ist **eine Hand völlig abgenagt und skelettiert**. Khirin starrt auf die Stelle, an der früher das Loch in ihrem Bauch war.
+
 ## Verknüpfungen
 
 - [[Cadnix]]
@@ -331,3 +341,4 @@ status: developing
 - [[Session 31]] · [[Session 31 transcript]]
 - [[Session 32]] · [[Session 32 transcript]]
 - [[Session 33]] · [[Session 33 transcript]]
+- [[Session 34]] · [[Session 34 transcript]]

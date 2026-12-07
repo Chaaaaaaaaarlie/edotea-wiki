@@ -2,7 +2,7 @@
 type: meta
 title: "Wiki Index"
 created: 2026-05-11
-updated: 2026-11-23
+updated: 2026-12-07
 tags:
   - meta
 status: mature
@@ -26,7 +26,7 @@ Master catalog. Updated on every ingest.
 ### NPCs (35)
 - [[Alter Magier auf dem schwarzen Drachen]] *(neu, S32 — Drachenreiter mit rotem/blauem/schwarzem Drachen, schickte laut Scale Piercer die Spinnenwesen)* · [[Zeldris]] *(neu, S31 — aus dem Styx entkommener Rebellen-Teufel)* · [[Legend Crafter]] *(neu, S31 — Schmied in Cloud Fang)* · [[Fateweaver]] *(neu, S31 — Schneiderin in Cloud Fang)* · [[Aalafiel]] · [[Borgrim Runenbrecher]] · [[Crucellus]] · [[Edgar Thorne]] · [[Elfaria Albis von Sylphid]] · [[Elliot]] *(S29: steht laut Pyraschan im Gefolge des [[Goetterfunke|Götterfunken]])* · [[Fiona Casterwill]] · [[Fohlen]] · [[Fürst Alator]] · [[Jack]] · [[Cassomir]] · [[Lucien]] · [[Lysanthiriel Vaelora]] · [[Magilanikas Maven]] · [[Magolor]] *(S30: unbestätigte Verbindung zum Spinnenbeinige-Kreaturen-Angriff auf [[Cloud Fang]])* · [[Markus L. Kalinion]] · [[Nora]] · [[Palamedis]] · [[Scale Piercer]] *(S29 ausgebaut, S30: neue Details zu Verstümmelungs-Strafpraxis)* · [[Sophie Marie]] · [[Spymaster]] · [[Storm Holder]] *(Stub→ausgebaut S29)* · [[Twilight (Pony)]] · [[Virion Loramis]] · [[Wilhelm Casterwill]] · [[Wukong]] · [[Y'Chak]] · [[Zwergenmeister Schmiedemeisterei]] · [[Magda]] *(neu, S27 — S30: ihr Patient ist bestätigt nicht Khirin)* · [[Fährmann des Styx]] *(neu, S27)* · [[Nature's Guide]] *(neu, S30 — Simian-Druide, entsteinert Khirin, entfernt die Flüche der Gruppe; S33: stellvertretendes Oberhaupt von Cloud Fang)*
 
-## Locations (38) — see [[_index|Locations Index]]
+## Locations (39) — see [[_index|Locations Index]]
 - Kontinent: [[Kontinent Edotea]] · [[Cloud Fang]] *(S30: bestätigt Sims Heimatdorf; S31: Gruppe im Dorf, Sims Hütte als Basis; S32: Sim neues Oberhaupt)* · [[Erliorwald]] · [[Nebelwald]] · [[Wesh]]
 - Cloud Fang: [[Druidenschrein (Cloud Fang)]] *(neu, S30)*
 - Erliorwald: [[Gruft des Buches]]
@@ -40,7 +40,7 @@ Master catalog. Updated on every ingest.
 - Riss-Stand: [[Eiswueste-Vulkan-Riss]]
 - [[Avernus]]: [[Imp-Höhle]] · [[Styx]] *(neu, S27)*
 - Unbekannt (evtl. nicht mehr Avernus): [[Olmea-Wald]] *(neu, S28, umbenannt S29 — Arbeitstitel „Kristallhöhlenwald" per Alias erhalten; S30: Krater mit Ork-Arm, Nordwesten-Geografie ergänzt)*
-- Olmea-Wald: [[Verborgener Blütenbaum]] *(neu, S33 — magische Baum-Tür, öffnet sich durch vollständiges Erblühen; ruft nach Naeli)*
+- Olmea-Wald: [[Verborgener Blütenbaum]] *(neu, S33 — magische Baum-Tür, öffnet sich durch vollständiges Erblühen; ruft nach Naeli; S34 geöffnet)* · [[Höhlen unter dem Blütenbaum]] *(neu, S34 — Spinnennest, Unterwasserströmung, es geht tiefer)*
 
 ## Lore (19) — see [[_index|Lore Index]]
 - Götter: [[Corellon]] · [[Ilmater]] · [[Lathander]] · [[Marcosias]] · [[Torm]] · [[Tymora]] · [[Tyr]]
@@ -49,23 +49,23 @@ Master catalog. Updated on every ingest.
 - Entitäten: [[das Nichts]] · [[Djinn]] · [[Sariel]] *(neu, S27; Schreibweise unbestätigt)*
 - Ebenen: [[Feenwildnis]] · [[Avernus]] *(evtl. seit S28 verlassen, unbestätigt)*
 
-## Bestiarium (26)
-- [[Dire Wolf]] *(neu, S28)* · [[Dornenteufel]] · [[Drift-Zeppelin]] · [[Eulenbärin]] · [[Eulen-Harpyie]] *(neu, S33 — „Owl Harpies", Sleeping Song, Darkness)* · [[Gedankenschaender]] · [[Geist]] · [[Imp]] · [[Kettenteufel]] · [[Knochenteufel]] · [[Larvenschwarm]] · [[Ork (Kreatur)]] *(neu, S28)* · [[Revenant]] · [[Riesenvögel (Olmea-Wald)]] *(neu, S29)* · [[Rictus Mors]] · [[Shadow]] · [[Skelett]] · [[Spectre]] · [[Spinnenwesen]] · [[Tabaxi]] *(neu, S29)* · [[Treant]] · [[Weiße Echse (Vision)]] *(neu, S30 — nur als Vision gesehen, Existenz unbestätigt)* · [[Will o Wisp]] · [[Worg]] · [[Wraith]] · [[Zombie]]
+## Bestiarium (27)
+- [[Dire Wolf]] *(neu, S28)* · [[Dornenteufel]] · [[Drift-Zeppelin]] · [[Eulenbärin]] · [[Eulen-Harpyie]] *(neu, S33 — „Owl Harpies", Sleeping Song, Darkness)* · [[Gedankenschaender]] · [[Geist]] · [[Imp]] · [[Kettenteufel]] · [[Knochenteufel]] · [[Larvenschwarm]] · [[Ork (Kreatur)]] *(neu, S28)* · [[Revenant]] · [[Riesenspinnen (Blütenbaum)]] *(neu, S34)* · [[Riesenvögel (Olmea-Wald)]] *(neu, S29)* · [[Rictus Mors]] · [[Shadow]] · [[Skelett]] · [[Spectre]] · [[Spinnenwesen]] · [[Tabaxi]] *(neu, S29)* · [[Treant]] · [[Weiße Echse (Vision)]] *(neu, S30 — nur als Vision gesehen, Existenz unbestätigt)* · [[Will o Wisp]] · [[Worg]] · [[Wraith]] · [[Zombie]]
 
-## Items (27) — see [[_index|Items Index]]
-- [[Runenstein von Nature's Guide]] *(neu, S33 — Nachrichtenadresse für Nature's Guides Familiars, bei Sim)* · [[Tabaxi-Puzzlebox]] *(neu, S32)* · [[Ring des blutenden Magiers]] *(neu, S32)* · [[Ringe des hilfreichen Magiers]] *(neu, S32)* · [[Scale Piercers Drachenspeer]] *(neu, S32)* · [[Gnadenpfeile]] *(neu, S31 — Sims Erbe: 10 Gnaden- + 3 Elementarpfeile)* · [[Aalafiels Trank]] · [[Akronisjuwel]] · [[Bastardschwert aus Avernus]] *(S29: identifiziert, +2, 1d4 Selbstschaden)* · [[Blaue Metallbarren]] · [[Bogen +2]] · [[Cloak of Many Fashions]] *(S29: als Höllenkonstrukt enttarnt, dennoch auf Hrímnir attuned)* · [[Demon Core]] · [[Dis-Enchanter]] · [[Drachenzahn]] · [[Goldene Drachenschuppe]] · [[Grünes Erz (Avernus)]] *(S29: identifiziert als Batorianischer Stahl)* · [[Gurde]] · [[Krone des Hohen Rates]] · [[Lady Günthers Flasche]] · [[Lysandriels Ring]] · [[Magischer Schluessel]] · [[Spell-Slot-Anhänger]] · [[Staff of Charming]] · [[Staff of Fire]] · [[Staff of Warning]] · [[Wappen des alten Kalineon]]
+## Items (28) — see [[_index|Items Index]]
+- [[Chitin-Panzer (Riesenspinne)]] *(neu, S34 — Rüstungsmaterial, bei Hrímnir)* · [[Runenstein von Nature's Guide]] *(neu, S33 — Nachrichtenadresse für Nature's Guides Familiars, bei Sim)* · [[Tabaxi-Puzzlebox]] *(neu, S32)* · [[Ring des blutenden Magiers]] *(neu, S32)* · [[Ringe des hilfreichen Magiers]] *(neu, S32)* · [[Scale Piercers Drachenspeer]] *(neu, S32)* · [[Gnadenpfeile]] *(neu, S31 — Sims Erbe: 10 Gnaden- + 3 Elementarpfeile)* · [[Aalafiels Trank]] · [[Akronisjuwel]] · [[Bastardschwert aus Avernus]] *(S29: identifiziert, +2, 1d4 Selbstschaden)* · [[Blaue Metallbarren]] · [[Bogen +2]] · [[Cloak of Many Fashions]] *(S29: als Höllenkonstrukt enttarnt, dennoch auf Hrímnir attuned)* · [[Demon Core]] · [[Dis-Enchanter]] · [[Drachenzahn]] · [[Goldene Drachenschuppe]] · [[Grünes Erz (Avernus)]] *(S29: identifiziert als Batorianischer Stahl)* · [[Gurde]] · [[Krone des Hohen Rates]] · [[Lady Günthers Flasche]] · [[Lysandriels Ring]] · [[Magischer Schluessel]] · [[Spell-Slot-Anhänger]] · [[Staff of Charming]] · [[Staff of Fire]] · [[Staff of Warning]] · [[Wappen des alten Kalineon]]
 
-## Sessions (34) — see [[_index|Sessions Index]]
-- [[Session 33]] · [[Session 32]] · [[Session 31]] · [[Session 30]] · [[Session 29]] · [[Session 28]] · [[Session 27]] · [[Session 26]] · [[Session 25]] · [[Session 24]] · [[Session 23]] · [[Session 22]] · [[Session 21]] · [[Session 20]] · [[Session 19]] · [[Session 18]] · [[Session 17]] · [[Session 16]] · [[Session 15]] · [[Session 14]] · [[Session 13]] · [[Session 12]] · [[Session 11]] · [[Session 10]] · [[Session 9]] · [[Session 8]] · [[Session 7]] · [[Session 6]] · [[Session 5]] · [[Session 4]] · [[Session 3]] · [[Session 2]] · [[Session 1]] · [[Session 0]]
+## Sessions (35) — see [[_index|Sessions Index]]
+- [[Session 34]] · [[Session 33]] · [[Session 32]] · [[Session 31]] · [[Session 30]] · [[Session 29]] · [[Session 28]] · [[Session 27]] · [[Session 26]] · [[Session 25]] · [[Session 24]] · [[Session 23]] · [[Session 22]] · [[Session 21]] · [[Session 20]] · [[Session 19]] · [[Session 18]] · [[Session 17]] · [[Session 16]] · [[Session 15]] · [[Session 14]] · [[Session 13]] · [[Session 12]] · [[Session 11]] · [[Session 10]] · [[Session 9]] · [[Session 8]] · [[Session 7]] · [[Session 6]] · [[Session 5]] · [[Session 4]] · [[Session 3]] · [[Session 2]] · [[Session 1]] · [[Session 0]]
 
-## Sources (21) — see [[_index|Sources Index]]
-- [[Session 33 transcript]] · [[Session 32 transcript]] · [[Session 31 transcript]] · [[Session 30 transcript]] · [[Session 29 transcript]] · [[Session 28 transcript]] · [[Session 27 transcript]] · [[Session 26 transcript]] · [[Session 25 transcript]] · [[Session 24 transcript]] · [[Session 23 transcript]] · [[Session 22 transcript]] · [[Session 21 transcript]] · [[Session 20 transcript]] · [[Session 19 transcript]] · [[Session 17 transcript]] · [[Session 16 transcript]] · [[Session 15 transcript]] · [[Session 12 transcript]] · [[Session 13 transcript]] · [[Session 14 transcript]] · [[Tagebücher Wilhelm Casterwill]]
+## Sources (22) — see [[_index|Sources Index]]
+- [[Session 34 transcript]] · [[Session 33 transcript]] · [[Session 32 transcript]] · [[Session 31 transcript]] · [[Session 30 transcript]] · [[Session 29 transcript]] · [[Session 28 transcript]] · [[Session 27 transcript]] · [[Session 26 transcript]] · [[Session 25 transcript]] · [[Session 24 transcript]] · [[Session 23 transcript]] · [[Session 22 transcript]] · [[Session 21 transcript]] · [[Session 20 transcript]] · [[Session 19 transcript]] · [[Session 17 transcript]] · [[Session 16 transcript]] · [[Session 15 transcript]] · [[Session 12 transcript]] · [[Session 13 transcript]] · [[Session 14 transcript]] · [[Tagebücher Wilhelm Casterwill]]
 
 ## Factions (1) — see [[_index|Factions Index]]
 - [[Kalineon-Royalisten]]
 
 ## Quests (3) — see [[_index|Quests Index]]
-- [[Weiße Echse aufspüren]] *(neu, S32 — aktiv; S33: Richtung Nordwesten bestätigt, Spur führt zum [[Verborgener Blütenbaum|Blütenbaum]])* · [[Frieden mit den Tabaxi]] *(neu, S32 — pending)* · [[Scale Piercer herausfordern]] *(S32 — abgeschlossen: Sim gewinnt)*
+- [[Weiße Echse aufspüren]] *(neu, S32 — aktiv; S33: Richtung Nordwesten bestätigt, Spur führt zum [[Verborgener Blütenbaum|Blütenbaum]]; S34: Baum geöffnet, „Gehe tiefer in die Erde")* · [[Frieden mit den Tabaxi]] *(neu, S32 — pending)* · [[Scale Piercer herausfordern]] *(S32 — abgeschlossen: Sim gewinnt)*
 
 ## Questions — see [[_index|Questions Index]]
 *(noch keine Q&A gespeichert)*
@@ -78,7 +78,9 @@ Master catalog. Updated on every ingest.
 
 ## Bekannte Lücken
 
-> [!gap] **Session 33 — Wie öffnet man den Blütenbaum?** Er muss „komplett erblühen". Druidcraft wirkt nicht, Plant Growth steht aus. Was liegt dahinter? → [[Verborgener Blütenbaum]].
+> [!gap] **Session 34 — Wie tief geht es hinunter?** Naeli spürt: „Gehe tiefer in die Erde." Gibt es eine Mutter der Spinnen? Woher stammen Skelette und die große Flosse? → [[Höhlen unter dem Blütenbaum]], [[Riesenspinnen (Blütenbaum)]].
+
+> [!gap] **Session 33 — Wie öffnet man den Blütenbaum?** — ✅ Geklärt in [[Session 34]]: Druidcraft auf alle Astlöcher und Naelis Aura of Vitality öffnen ihn. Was er ist und wer ihn schuf, bleibt offen → [[Verborgener Blütenbaum]].
 
 > [!gap] **Session 33 — Naelis Verwandlung**: etwa 26 cm Wachstum, Blässe, schuppige Hautstellen, begann im Wald. Ursache unbekannt → [[Naeli]].
 

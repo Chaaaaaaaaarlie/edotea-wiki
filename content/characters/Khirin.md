@@ -19,14 +19,16 @@ related:
   - Ringe des hilfreichen Magiers
   - Session 33
   - Verborgener Blütenbaum
+  - Session 34
 sources:
   - Session 28 transcript
   - Session 30 transcript
   - Session 31 transcript
   - Session 32 transcript
   - Session 33 transcript
+  - Session 34 transcript
 created: 2026-05-11
-updated: 2026-11-23
+updated: 2026-12-07
 status: developing
 ---
 # Khirin
@@ -253,6 +255,14 @@ Unter dieser Annahme gilt für [[Session 26]]:
 - Kontert den Sleeping Song der [[Eulen-Harpyie|Eulen-Harpyien]] mit einem Merkmal, das er „Lethargie Resilience" nennt, und zupft danach Federn aus der Leiche.
 - Setzt am [[Verborgener Blütenbaum|Blütenbaum]] seine **Maske** auf. Sie macht Verborgenes sichtbar (Tiere, Pavillonkrone, Blüten), lädt sich einmal am Tag auf und endet beim Abnehmen. Er klettert trotz Prothesenschmerzen hoch (erster Versuch gescheitert) und lotst die anderen. Sein geträufelter Sake lässt Knospen sprießen.
 
+## [[Session 34]] — Feuerteufel unter dem Baum
+
+- Entdeckt mit der **Maske** die winzigen Triebe in den Astlöchern des [[Verborgener Blütenbaum|Blütenbaums]]. Laut Khirin hält die Maske eine halbe Stunde. Er kann sie per Constitution-Check verlängern, bekommt dann aber beim Abklingen einen Exhaustion-Punkt. Er nimmt sie nach etwa einer halben Stunde ab und hat danach laut DM „richtig rot zugekokste Augen".
+- Wirft einen Stein mit **Light** in den Schacht und springt nach Naeli hinterher. Hakt sich mit der Prothese am Seil ein. Sim bringt ihn im Arm durch die Strömung.
+- Zauber: **Command** („Flee"), **Scorching Ray** (brennt Hrímnir aus einem Netz und trifft ihn dabei), **Ray of Frost**, mindestens zwei **Fireballs** (sechs bis acht Spinnen auf einmal) und **Misty Step** aus dem Griff der großen Spinne. Beim zweiten Fireball fehlt die Sculpt-Spells-Aussparung in Foundry, Naeli und Hrímnir werden getroffen, der DM erstattet die HP.
+- Ein Merkmal namens **„Reflecting Enchantments"** verwandelt einen misslungenen Rettungswurf gegen Verzauberung in einen Erfolg. Khirin habe es „schon ewig" und sei darauf eingestimmt, woher es stammt, ist im Vault nicht dokumentiert.
+- Möchte bald in eine **Bibliothek**, um Zauber nachzulernen. Leomund's Tiny Hut hat er nicht.
+
 ## Verknüpfungen
 
 - [[Carbus]]
@@ -317,3 +327,4 @@ Unter dieser Annahme gilt für [[Session 26]]:
 - [[Session 31]] · [[Session 31 transcript]]
 - [[Session 32]] · [[Session 32 transcript]]
 - [[Session 33]] · [[Session 33 transcript]]
+- [[Session 34]] · [[Session 34 transcript]]
